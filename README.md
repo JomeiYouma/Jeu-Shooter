@@ -1,5 +1,7 @@
 # 🔫 Custom 2D Shooter Component
 
+**Démo en ligne :** https://jomeiyouma.github.io/Jeu-Shooter/
+
 Un moteur de jeu de tir 2D hautement personnalisable et configurable, conçu comme un composant **React** robuste utilisant **JavaScript**. Traversez des niveaux, collectez des items et éliminez vos ennemis pour atteindre la victoire.
 
 ---
