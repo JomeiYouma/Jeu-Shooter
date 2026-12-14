@@ -1,24 +1,52 @@
-# 🔫 Custom 2D Shooter Component
+# Jeu Shooter
 
-**Démo en ligne :** https://jomeiyouma.github.io/Jeu-Shooter/
+Top-down 2D arcade shooter built as a reusable React component: drive, shoot and collect upgrades through 20 levels and two bosses.
 
-Un moteur de jeu de tir 2D hautement personnalisable et configurable, conçu comme un composant **React** robuste utilisant **JavaScript**. Traversez des niveaux, collectez des items et éliminez vos ennemis pour atteindre la victoire.
+**Play online:** https://jomeiyouma.github.io/Jeu-Shooter/
 
----
+## Features
 
-## 🇫🇷 Français
+- One world of 20 levels (attack, bonus and boss levels), with enemy stats scaled up in the second half.
+- 8 enemy types with their own movement patterns and weapons, animated GIF bullets and explosions.
+- 35 items with rarity-weighted drops: healing, shield, speed, turbo, new weapons, weapon modifiers (fire rate, damage, bullet size, bounce, homing).
+- Several weapons can be equipped at once, each with its own fire rate and salvos.
+- Turbo with rechargeable bars, shield, health and acceleration gauges drawn on the canvas.
+- Fullscreen on click, pause, controls popup before the first game.
+- French and English UI (i18next). French is the default; the language is read from `localStorage.lang` (`fr` or `en`).
 
-### 📝 Description
-Ce projet est un composant React polyvalent qui permet d'intégrer un shooter 2D dans n'importe quelle application web. Entièrement piloté par la configuration, vous pouvez modifier les types d'ennemis, les loots et les propriétés des niveaux via des simples objets JSON ou des props.
+## Controls
 
-### 🎮 Gameplay
-* **Mouvement** : Navigation fluide dans l'environnement 2D.
-* **Combat** : Système de tir pour éliminer les vagues d'ennemis.
-* **Objectifs** : Récupérer des items spécifiques pour débloquer la progression et atteindre la fin du niveau.
+Keyboard mode (default, `KEYBOARD_MOVEMENT = 1` in `src/config.js`):
 
-### ⚙️ Personnalisation
-Le composant accepte une prop `config` permettant de définir :
-* Les statistiques du joueur (vitesse, points de vie, cadence de tir).
-* Le comportement des ennemis (IA de base, points de vie, dégâts).
-* La table de loot (fréquence d'apparition des items).
-* Les assets visuels (sprites, arrière-plans).
+- **Z / Q / S / D** or **arrow keys**: move
+- **Space**: shoot
+- **Shift**: turbo
+- **P**: pause
+
+Mouse mode (`KEYBOARD_MOVEMENT = 0`): move with the mouse, hold the left button to shoot.
+
+## Customisation
+
+Game data lives in plain JS files under `src/data/`: weapons, items, enemy types, obstacles, the player's starting stats and the levels of `world1.js`. Gameplay switches (weapon replacement, shared weapon modifiers, input mode) are in `src/config.js`. The component itself takes `width` and `height` props:
+
+```jsx
+import ShooterGame from './ShooterGame'
+
+<ShooterGame width={900} height={540} />
+```
+
+## Stack
+
+React 19, Canvas 2D, i18next / react-i18next, gifuct-js, Vite, ESLint.
+
+## Run locally
+
+```bash
+npm install
+npm run dev       # development server
+npm run build     # production build in dist/
+npm run preview   # serve the production build
+npm run lint      # ESLint
+```
+
+Pushing to `dev` builds the game and deploys it to GitHub Pages (`.github/workflows/deploy.yml`).
