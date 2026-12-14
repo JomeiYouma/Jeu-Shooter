@@ -1,13 +1,14 @@
 /**
- * Classe Level — Définition d'un niveau.
+ * Level: definition of a level.
  *
- * Propriétés :
- *  - levelNo         : Numéro du niveau
+ * Properties:
+ *  - levelNo         : Level number
  *  - type            : "bonus" | "attack" | "boss"
- *  - enemies         : Liste d'ennemis du niveau (tableau d'objets Enemy ou de configs)
- *  - amountOfItems   : Nombre d'items qui apparaîtront
- *  - amountOfObstacles : Nombre d'obstacles qui apparaîtront
- *  - rarity          : Rareté min des drops / spawns ("common", "rare", "epic", "legendary")
+ *  - enemies         : Enemies of the level (Enemy objects or configs)
+ *  - amountOfItems   : Number of items that will spawn
+ *  - amountOfObstacles : Number of obstacles that will spawn
+ *  - rarity          : Minimum rarity of drops / spawns ("common", "rare", "epic", "legendary")
+ *  - enemyScale      : Multiplier applied to enemy HP, damage and speed
  */
 export default class Level {
   /** @type {"bonus"|"attack"|"boss"} */
