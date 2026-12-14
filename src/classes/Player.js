@@ -1,20 +1,20 @@
 /**
- * Classe Player (Ourself) — Le vaisseau du joueur.
+ * Player (Ourself): the player's vehicle.
  *
- * Propriétés :
- *  - acceleration     : Accélération (Microchip) — contrôle la réactivité
- *  - weapons          : Liste d'armes équipées (tirées simultanément au clic / hold)
- *  - shieldForce      : Points de bouclier consommables (max 4) — absorbe les dégâts avant les PV
- *  - healthPoints     : PV actuels
- *  - maxHealth        : PV maximum
- *  - contactDamage    : Dégâts infligés au contact (Spikes)
- *  - maxSpeed         : Vitesse max globale (Engine) — multiplicateur vitesse avant
- *  - maxSideSpeed     : Vitesse latérale max (Sterwheel) — multiplicateur gauche/droite
- *  - maxBrakeSpeed    : Vitesse de freinage max (Sterwheel) — multiplicateur arrière
- *  - immunityTime     : Durée d'invulnérabilité après un coup (ms)
- *  - width            : Largeur du sprite (px)
- *  - height           : Hauteur du sprite (px)
- *  - png              : { full, damaged, destroyed } — chemins vers les sprites
+ * Properties:
+ *  - acceleration     : Acceleration (Microchip), controls responsiveness
+ *  - weapons          : Equipped weapons (fired together on click / hold)
+ *  - shieldForce      : Consumable shield points (max 4), absorb damage before HP
+ *  - healthPoints     : Current HP
+ *  - maxHealth        : Max HP
+ *  - contactDamage    : Damage dealt on contact (Spikes)
+ *  - maxSpeed         : Global max speed (Engine), forward speed multiplier
+ *  - maxSideSpeed     : Max side speed (Sterwheel), left/right multiplier
+ *  - maxBrakeSpeed    : Max braking speed (Sterwheel), backward multiplier
+ *  - immunityTime     : Invulnerability time after a hit (ms)
+ *  - width            : Sprite width (px)
+ *  - height           : Sprite height (px)
+ *  - png              : { full, damaged, destroyed }: sprite paths
  */
 export default class Player {
   constructor({
@@ -56,7 +56,7 @@ export default class Player {
     this.turboBarDuration = turboBarDuration
     this.turboRechargeTime = turboRechargeTime
 
-    // État d'exécution (géré par le moteur)
+    // Runtime state (managed by the engine)
     this.x = 0
     this.y = 0
     this.isImmune = false

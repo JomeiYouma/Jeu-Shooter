@@ -1,9 +1,9 @@
 /**
  * ═══════════════════════════════════════════════════════════════
- *  MONDE 1  —  Suite de niveaux du premier monde
+ *  WORLD 1  —  Levels of the first world
  * ═══════════════════════════════════════════════════════════════
  *
- *  Pour les enemies : `type` = index dans enemyTypes.js
+ *  In `enemies`: `type` = index in enemyTypes.js
  */
 import Level from '../classes/Level.js'
 import World from '../classes/World.js'
@@ -12,7 +12,7 @@ const world1 = new World({
   name: 'Monde 1 — Fuite vers la base',
   nameKey: 'world.world1_name',
   levels: [
-    // ── Niveau 1 : Échauffement ──────────────────────────────
+    // ── Level 1: Warm-up ───────────────────────────────────
     new Level({
       levelNo: 1,
       type: 'attack',
@@ -28,7 +28,7 @@ const world1 = new World({
       rarity: 'common',
     }),
 
-    // ── Niveau 2 : Premiers soldats ─────────────────────────
+    // ── Level 2: First soldiers ───────────────────────────
     new Level({
       levelNo: 2,
       type: 'attack',
@@ -46,7 +46,7 @@ const world1 = new World({
       rarity: 'common',
     }),
 
-    // ── Niveau 3 : Bonus ─────────────────────────────────────
+    // ── Level 3: Bonus ───────────────────────────────────────
     new Level({
       levelNo: 3,
       type: 'bonus',
@@ -56,7 +56,7 @@ const world1 = new World({
       rarity: 'rare',
     }),
 
-    // ── Niveau 4 : Éclaireurs & soldats ─────────────────────
+    // ── Level 4: Raiders & soldiers ────────────────────────
     new Level({
       levelNo: 4,
       type: 'attack',
@@ -75,7 +75,7 @@ const world1 = new World({
       rarity: 'common',
     }),
 
-    // ── Niveau 5 : Assaut mixte ─────────────────────────────
+    // ── Level 5: Mixed assault ───────────────────────────────
     new Level({
       levelNo: 5,
       type: 'attack',
@@ -94,7 +94,7 @@ const world1 = new World({
       rarity: 'rare',
     }),
 
-    // ── Niveau 6 : Snipers & bombardiers ────────────────────
+    // ── Level 6: Snipers & bombers ──────────────────────────
     new Level({
       levelNo: 6,
       type: 'attack',
@@ -114,7 +114,7 @@ const world1 = new World({
       rarity: 'rare',
     }),
 
-    // ── Niveau 7 : Bonus ─────────────────────────────────────
+    // ── Level 7: Bonus ───────────────────────────────────────
     new Level({
       levelNo: 7,
       type: 'bonus',
@@ -124,7 +124,7 @@ const world1 = new World({
       rarity: 'epic',
     }),
 
-    // ── Niveau 8 : Tourelles & tanks ────────────────────────
+    // ── Level 8: Turrets & tanks ─────────────────────────────
     new Level({
       levelNo: 8,
       type: 'attack',
@@ -144,7 +144,7 @@ const world1 = new World({
       rarity: 'rare',
     }),
 
-    // ── Niveau 9 : Chaos total ──────────────────────────────
+    // ── Level 9: Total chaos ────────────────────────────────
     new Level({
       levelNo: 9,
       type: 'attack',
@@ -168,7 +168,7 @@ const world1 = new World({
       rarity: 'epic',
     }),
 
-    // ── Niveau 10 : Boss ─────────────────────────────────────
+    // ── Level 10: Boss ───────────────────────────────────────
     new Level({
       levelNo: 10,
       type: 'boss',
@@ -187,11 +187,11 @@ const world1 = new World({
     }),
 
     // ════════════════════════════════════════════════════════
-    //  ACTE II — Après-boss : la difficulté monte d'un cran
-    //  (chaque niveau utilise enemyScale → vie/dégâts/vitesse ×)
+    //  ACT II — After the boss: difficulty steps up
+    //  (each level uses enemyScale -> HP / damage / speed ×)
     // ════════════════════════════════════════════════════════
 
-    // ── Niveau 11 : Reprise musclée ─────────────────────────
+    // ── Level 11: Heavy restart ──────────────────────────────
     new Level({
       levelNo: 11,
       type: 'attack',
@@ -211,7 +211,7 @@ const world1 = new World({
       rarity: 'rare',
     }),
 
-    // ── Niveau 12 : Meute d'éclaireurs ──────────────────────
+    // ── Level 12: Raider pack ────────────────────────────────
     new Level({
       levelNo: 12,
       type: 'attack',
@@ -232,7 +232,7 @@ const world1 = new World({
       rarity: 'rare',
     }),
 
-    // ── Niveau 13 : Bonus (récompenses épiques) ─────────────
+    // ── Level 13: Bonus (epic rewards) ───────────────────────
     new Level({
       levelNo: 13,
       type: 'bonus',
@@ -242,7 +242,7 @@ const world1 = new World({
       rarity: 'epic',
     }),
 
-    // ── Niveau 14 : Embuscade lourde ────────────────────────
+    // ── Level 14: Heavy ambush ──────────────────────────────
     new Level({
       levelNo: 14,
       type: 'attack',
@@ -262,7 +262,7 @@ const world1 = new World({
       rarity: 'rare',
     }),
 
-    // ── Niveau 15 : Tir croisé des snipers ──────────────────
+    // ── Level 15: Sniper crossfire ──────────────────────────
     new Level({
       levelNo: 15,
       type: 'attack',
@@ -283,7 +283,7 @@ const world1 = new World({
       rarity: 'epic',
     }),
 
-    // ── Niveau 16 : Forteresse de tourelles ─────────────────
+    // ── Level 16: Turret fortress ───────────────────────────
     new Level({
       levelNo: 16,
       type: 'attack',
@@ -304,7 +304,7 @@ const world1 = new World({
       rarity: 'epic',
     }),
 
-    // ── Niveau 17 : Bonus (récompenses légendaires) ─────────
+    // ── Level 17: Bonus (legendary rewards) ──────────────────
     new Level({
       levelNo: 17,
       type: 'bonus',
@@ -314,7 +314,7 @@ const world1 = new World({
       rarity: 'legendary',
     }),
 
-    // ── Niveau 18 : Tempête de feu ──────────────────────────
+    // ── Level 18: Firestorm ──────────────────────────────────
     new Level({
       levelNo: 18,
       type: 'attack',
@@ -339,7 +339,7 @@ const world1 = new World({
       rarity: 'epic',
     }),
 
-    // ── Niveau 19 : Avant-garde du boss final ───────────────
+    // ── Level 19: Final boss vanguard ───────────────────────
     new Level({
       levelNo: 19,
       type: 'attack',
@@ -361,7 +361,7 @@ const world1 = new World({
       rarity: 'legendary',
     }),
 
-    // ── Niveau 20 : Boss final ──────────────────────────────
+    // ── Level 20: Final boss ─────────────────────────────────
     new Level({
       levelNo: 20,
       type: 'boss',

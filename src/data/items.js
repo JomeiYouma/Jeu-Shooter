@@ -1,5 +1,5 @@
 /**
- * ITEMS - Objets ramassables (add = ajoute, replace = remplace)
+ * ITEMS - pickups (add = adds to a stat, replace = replaces it)
  */
 import Item from '../classes/Item.js'
 import itemA from '../assets/Items/item_a.png'
@@ -41,7 +41,7 @@ const PLAYER_WEAPONS = [0, 1, 2, 13, 14, 15, 16, 17, 18, 19, 20, 21]
 const EXTRA_WEAPONS = [23, 24]
 
 const items = [
-  // [0] Kit de reparation - heal
+  // [0] Repair kit - heal
   new Item({
     name: 'Kit de reparation',
     nameKey: 'game.items.repair_kit.name',
@@ -54,7 +54,7 @@ const items = [
     png: itemH,
   }),
 
-  // [1] Turbo Engine - vitesse
+  // [1] Turbo Engine - speed
   new Item({
     name: 'Moteur forge',
     nameKey: 'game.items.engine.name',
@@ -67,7 +67,7 @@ const items = [
     png: itemF,
   }),
 
-  // [2] Booster turbo
+  // [2] Turbo booster
   new Item({
     name: 'Booster turbo',
     nameKey: 'game.items.turbo_booster.name',
@@ -80,7 +80,7 @@ const items = [
     png: itemEngineImg,
   }),
 
-  // [3] Nitro - Refill Turbo (detecte dans physics.js via usedVar === '_dummy_fuel')
+  // [3] Nitro - refills the turbo (detected in physics.js via usedVar === '_dummy_fuel')
   new Item({
     name: 'Nitro',
     nameKey: 'game.items.nitro.name',
@@ -93,7 +93,7 @@ const items = [
     png: itemFuelImg,
   }),
 
-  // [4] Plaque de blindage - bouclier
+  // [4] Armour plate - shield
   new Item({
     name: 'Plaque de blindage',
     nameKey: 'game.items.armor_plate.name',
@@ -106,7 +106,7 @@ const items = [
     png: itemC,
   }),
 
-  // [5] Blindage renforce - maxHealth
+  // [5] Reinforced armour - maxHealth
   new Item({
     name: 'Blindage renforce',
     nameKey: 'game.items.reinforced_armor.name',
@@ -119,7 +119,7 @@ const items = [
     png: itemHealth,
   }),
 
-  // [6] Double Canon
+  // [6] Double cannon
   new Item({
     name: 'Double Canon',
     nameKey: 'game.items.double_cannon.name',
@@ -132,7 +132,7 @@ const items = [
     png: itemN,
   }),
 
-  // [7] Cone de feu
+  // [7] Fire cone
   new Item({
     name: 'Cone de feu',
     nameKey: 'game.items.fire_cone.name',
@@ -158,7 +158,7 @@ const items = [
     png: itemA,
   }),
 
-  // [9] Gros canon
+  // [9] Big cannon
   new Item({
     name: 'Gros canon',
     nameKey: 'game.items.heavy_cannon.name',
@@ -171,7 +171,7 @@ const items = [
     png: itemGrosCanon,
   }),
 
-  // [10] Mitrailleuse
+  // [10] Machine gun
   new Item({
     name: 'Mitrailleuse',
     nameKey: 'game.items.machine_gun.name',
@@ -184,7 +184,7 @@ const items = [
     png: itemMachine,
   }),
 
-  // [11] Cadence amelioree
+  // [11] Improved fire rate
   new Item({
     name: 'Cadence amelioree',
     nameKey: 'game.items.fire_rate.name',
@@ -197,7 +197,7 @@ const items = [
     png: itemG,
   }),
 
-  // [12] Salve supplementaire
+  // [12] Extra salvo
   new Item({
     name: 'Salve supplementaire',
     nameKey: 'game.items.extra_burst.name',
@@ -210,7 +210,7 @@ const items = [
     png: itemAmmo,
   }),
 
-  // [13] Munitions lourdes
+  // [13] Heavy ammo
   new Item({
     name: 'Munitions lourdes',
     nameKey: 'game.items.heavy_ammo.name',
@@ -223,7 +223,7 @@ const items = [
     png: itemStronger,
   }),
 
-  // [14] Balles larges
+  // [14] Large bullets
   new Item({
     name: 'Balles larges',
     nameKey: 'game.items.wide_bullets.name',
@@ -236,7 +236,7 @@ const items = [
     png: itemSalve,
   }),
 
-  // [15] Microchip avance
+  // [15] Advanced microchip
   new Item({
     name: 'Microchip avance',
     nameKey: 'game.items.microchip.name',
@@ -249,7 +249,7 @@ const items = [
     png: itemE,
   }),
 
-  // [16] Retro-propulseur
+  // [16] Retro-thruster
   new Item({
     name: 'Retro-propulseur',
     nameKey: 'game.items.retro_thruster.name',
@@ -262,7 +262,7 @@ const items = [
     png: itemBrake,
   }),
 
-  // [17] Ailerons lateraux
+  // [17] Side fins
   new Item({
     name: 'Ailerons lateraux',
     nameKey: 'game.items.side_fins.name',
@@ -288,7 +288,7 @@ const items = [
     png: itemD,
   }),
 
-  // [19] Tri-canon
+  // [19] Tri-cannon
   new Item({
     name: 'Tri-canon',
     nameKey: 'game.items.tri_cannon.name',
@@ -301,7 +301,7 @@ const items = [
     png: item3,
   }),
 
-  // [20] Super double canon
+  // [20] Super double cannon
   new Item({
     name: 'Super double canon',
     nameKey: 'game.items.super_double_cannon.name',
@@ -327,7 +327,7 @@ const items = [
     png: itemWaller,
   }),
 
-  // [22] Pointes metalliques
+  // [22] Metal spikes
   new Item({
     name: 'Pointes metalliques',
     nameKey: 'game.items.metal_spikes.name',
@@ -340,7 +340,7 @@ const items = [
     png: itemSpikes,
   }),
 
-  // [23] Arme aleatoire - remplace
+  // [23] Random weapon - replaces one
   new Item({
     name: 'Arme aleatoire',
     nameKey: 'game.items.random_weapon.name',
@@ -353,9 +353,9 @@ const items = [
     png: itemPill,
   }),
 
-  // [24] Arme supplementaire - legendary
-  // NOTE : volontairement dupliquee avec [25] mais avec une rarete differente
-  //        (legendary vs divine) — donc taux de drop different selon la table de loot.
+  // [24] Extra weapon - legendary
+  // NOTE: intentionally duplicated with [25] but with a different rarity
+  //       (legendary vs divine), so the drop rate differs depending on the loot table.
   new Item({
     name: 'Arme supplementaire',
     nameKey: 'game.items.extra_weapon.name',
@@ -368,8 +368,8 @@ const items = [
     png: itemDual,
   }),
 
-  // [25] Arme supplementaire - divine
-  // NOTE : doublon volontaire de [24] avec rarete superieure — voir commentaire ci-dessus.
+  // [25] Extra weapon - divine
+  // NOTE: intentional duplicate of [24] with a higher rarity, see the comment above.
   new Item({
     name: 'Arme supplementaire',
     nameKey: 'game.items.extra_weapon.name',
@@ -395,7 +395,7 @@ const items = [
     png: itemShamrock,
   }),
 
-  // [27] Gros calibre
+  // [27] Heavy calibre
   new Item({
     name: 'Gros calibre',
     nameKey: 'game.items.large_caliber.name',
@@ -408,7 +408,7 @@ const items = [
     png: itemL,
   }),
 
-  // [28] Champ de repulsion
+  // [28] Repulsion field
   new Item({
     name: 'Champ de repulsion',
     nameKey: 'game.items.repulsion_field.name',
@@ -434,7 +434,7 @@ const items = [
     png: itemDesintegrator,
   }),
 
-  // [30] Lance-grenades rebondissantes
+  // [30] Bouncing grenade launcher
   new Item({
     name: 'Lance-grenades rebondissantes',
     nameKey: 'game.items.bounce_launcher.name',
@@ -447,7 +447,7 @@ const items = [
     png: itemBowl,
   }),
 
-  // [31] Fusil a tetes chercheuses
+  // [31] Homing rifle
   new Item({
     name: 'Fusil a tetes chercheuses',
     nameKey: 'game.items.homing_rifle.name',
@@ -460,7 +460,7 @@ const items = [
     png: itemSnipe,
   }),
 
-  // [32] Module de ricochet
+  // [32] Ricochet module
   new Item({
     name: 'Module de ricochet',
     nameKey: 'game.items.ricochet_module.name',
@@ -473,7 +473,7 @@ const items = [
     png: itemRebounce,
   }),
 
-  // [33] Module de guidage
+  // [33] Homing module
   new Item({
     name: 'Module de guidage',
     nameKey: 'game.items.guidance_module.name',
@@ -486,7 +486,7 @@ const items = [
     png: itemHook,
   }),
 
-  // [34] Bazooka mitrailleur
+  // [34] Machine-gun bazooka
   new Item({
     name: 'Bazooka mitrailleur',
     nameKey: 'game.items.bazooka.name',

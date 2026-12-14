@@ -1,15 +1,15 @@
 /**
- * Classe Enemy — Instance concrète d'un ennemi en jeu (spawn).
+ * Enemy: a concrete enemy instance in game (a spawn).
  *
- * Propriétés :
- *  - timeOfEntry      : Moment d'apparition en secondes (t + x depuis le début du niveau)
- *  - positionOfEntry  : Position X d'apparition (px) ou "random"
- *  - life             : PV actuels (copiés depuis le type à la création)
- *  - rotationOfEntry  : Rotation initiale (degrés)
- *  - type             : Référence vers un EnemyType (template)
+ * Properties:
+ *  - timeOfEntry      : Spawn time in seconds (from the start of the level)
+ *  - positionOfEntry  : Spawn X position (px) or "random"
+ *  - life             : Current HP (copied from the type on creation)
+ *  - rotationOfEntry  : Initial rotation (degrees)
+ *  - type             : Reference to an EnemyType (template)
  *
- * Les propriétés du type (movementSpeed, shieldForce, weapon, etc.)
- * sont accessibles directement via des getters de commodité.
+ * The type's properties (movementSpeed, shieldForce, weapon, etc.)
+ * are exposed directly through convenience getters.
  */
 import EnemyType from './EnemyType.js'
 
@@ -29,12 +29,12 @@ export default class Enemy {
     this.life = life ?? this.type.life
     this.rotationOfEntry = rotationOfEntry
 
-    // Position courante en jeu (mise à jour par le moteur)
+    // Current in-game position (updated by the engine)
     this.x = 0
     this.y = 0
   }
 
-  // ── Raccourcis vers le type ───────────────────────────────
+  // ── Shortcuts to the type ─────────────────────────────────
   get movementSpeed() { return this.type.movementSpeed }
   get shieldForce() { return this.type.shieldForce }
   get weapon() { return this.type.weapon }
