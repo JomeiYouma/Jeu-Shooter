@@ -115,7 +115,7 @@ function spawnOneObstacle(g, width) {
 
 // -- Spawn obstacles falling (initial quota) + respawn ----------
 export function spawnObstacles(g, level, dt, bounds) {
-  const { width, height } = bounds
+  const { width } = bounds
 
   // Initial quota spawn
   if (g.obstaclesSpawnedThisLevel < level.amountOfObstacles) {

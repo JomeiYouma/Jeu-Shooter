@@ -1,6 +1,6 @@
 import Player from '../classes/Player.js'
 import { world1 } from '../data/index.js'
-import { STATE, createStars, clamp } from './constants.js'
+import { STATE } from './constants.js'
 import { resetWeapons, fireWeapon, fireEnemyWeapons } from './weapons.js'
 import { spawnEnemies, spawnItems, spawnObstacles, queueObstacleRespawn } from './spawners.js'
 import { movePlayer, moveEnemies, handleCollisions } from './physics.js'

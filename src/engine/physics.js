@@ -1,7 +1,6 @@
 import { clamp, randBetween, accelCurve } from './constants.js'
 import { weapons } from '../data/index.js'
 import { resetWeapon } from './weapons.js'
-import { getGifPlayer } from './assets.js'
 import explosionEnemyGif from '../assets/fx/explosion_enemy.gif'
 import explosionPlayerGif from '../assets/fx/explosion_player.gif'
 import { KEYBOARD_MOVEMENT } from '../config.js'

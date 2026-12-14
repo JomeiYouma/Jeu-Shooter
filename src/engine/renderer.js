@@ -1,6 +1,5 @@
 import { clamp } from './constants.js'
 import { loadImg, getGifPlayer, ACCEL_BARS, RED_BARS, BLUE_BARS, ROAD_TILE } from './assets.js'
-import { weapons } from '../data/index.js'
 import { STATE } from './constants.js'
 import i18next from '../i18n.js'
 import { getLocalizedName } from '../utils/i18nLocalize.js'
